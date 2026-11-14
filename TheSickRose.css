@@ -1,0 +1,49 @@
+#sick-rose-image {
+    width: 120px;
+    margin: 0 auto 20px auto;
+    display: block;
+}
+
+.sick-rose {
+    width: 600px;
+    margin: auto;
+    text-align: center;
+}
+
+.sick-rose h1 {
+    font-size: 54px;
+    font-style: italic;
+    font-weight: normal;
+    margin: 30px 0 15px 0;
+}
+
+.sick-rose h2 {
+    font-size: 29px;
+    font-style: italic;
+    font-weight: normal;
+    margin: 0 0 40px 0;
+}
+
+.sick-rose-text {
+    width: 460px;
+    margin: auto;
+    text-align: center;
+}
+
+.sick-rose-text p {
+    font-size: 27px;
+    margin: 0 0 12px 0;
+}
+
+.poem.sick-rose {
+    width: 600px;
+    margin: auto;
+    text-align: center;
+}
+
+#sick-rose-image {
+    width: 100px;
+    height: auto;
+    margin: 0 auto 20px auto;
+    display: block;
+}
