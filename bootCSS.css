@@ -1,0 +1,12 @@
+:root {
+    scrollbar-gutter: auto !important;
+    overflow-x: clip;
+}
+
+p{
+    margin:0;
+}
+
+.mainContent a:link {
+    background-color: white;
+}
