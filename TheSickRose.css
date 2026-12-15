@@ -1,9 +1,3 @@
-#sick-rose-image {
-    width: 120px;
-    margin: 0 auto 20px auto;
-    display: block;
-}
-
 .sick-rose {
     width: 600px;
     margin: auto;
@@ -42,8 +36,8 @@
 }
 
 #sick-rose-image {
-    width: 100px;
+    width: 300px;
     height: auto;
-    margin: 0 auto 20px auto;
+    margin: 20px auto 20px auto;
     display: block;
 }

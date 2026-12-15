@@ -1,0 +1,49 @@
+#lost-image {
+    width: 120px;
+    margin: 0 auto 20px auto;
+    display: block;
+}
+
+.lost {
+    width: 600px;
+    margin: auto;
+    text-align: center;
+}
+
+.lost h1 {
+    font-size: 54px;
+    font-style: italic;
+    font-weight: normal;
+    margin: 30px 0 15px 0;
+}
+
+.lost h2 {
+    font-size: 29px;
+    font-style: italic;
+    font-weight: normal;
+    margin: 0 0 40px 0;
+}
+
+.lost-text {
+    width: 460px;
+    margin: auto;
+    text-align: center;
+}
+
+.lost-text p {
+    font-size: 27px;
+    margin: 0 0 12px 0;
+}
+
+.poem.lost {
+    width: 600px;
+    margin: auto;
+    text-align: center;
+}
+
+#lost-image {
+    width: 100px;
+    height: auto;
+    margin: 0 auto 20px auto;
+    display: block;
+}
